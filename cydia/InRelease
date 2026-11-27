@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: GramBook
+Label: GramBook
+Suite: stable
+Version: 1.0
+Codename: ios6
+Architectures: iphoneos-arm
+Components: main
+Description: GramBook — đọc sách / ebook từ Telegram cho iPhone / iPad iOS 5 / iOS 6 đã jailbreak — https://itovn.github.io/GramBook/
+MD5Sum:
+ 6e598403d4dea5a8f79df72734b301f6 2115 Packages
+ bec413771300815b79b1ac225970f5e3 720 Packages.gz
+ 8fcad7035879aa75275f39e9a5823896 884 Packages.bz2
+SHA256:
+ 3ee0e070290d0400af4a4da9b39f58849a70aa4d091414bca263dc549a210a29 2115 Packages
+ c29a5a15a2ac32e3b2a8af5394e75a28cb493d0e0172f2a6d0de51d23850a9b3 720 Packages.gz
+ 69e6a2f52ac08219af9b54a4435c5e7203b400d458d50201dd53fa1e3235ccd4 884 Packages.bz2
+
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCAAdFiEEQbH3fXqJHcKYXxKbP/wf15aRPS4FAmsJM2YACgkQP/wf15aR
+PS7vXQv/SKNDRaNKW8LEXoGAOOy3gTQWZjQVPiG7uFlyGhG8cqohp5DXhw1/bIRj
+wDBvcP9dHFvwlY1xC5ecMNMjwhMrqN65m0DOb2YNMsMUbFDdn+d/SOfacQj1PxLl
+TlGWp06GFnHRPk9xwdUdFi9RkjV6MJrfwIrQRqcMR8VbPCV5K67eS0ydyDlhAOMr
+tFXQX0df1gAnQvpLOjjll9dfw8CXCoNERbYd1FdnqoZJDdr1HPl1A1Yx5NeL0G0w
+i8lQrmXCoStWJPsxhUmeOXkpVfQ6aReFYA+BapGxjcrJzYjPIoxdB3YsZcxeOqkh
+8wqzllIG5x49LAp8KlfLdNi96L345zS2IEmvuGjWPg5WsLf+MSbSuiBzqcAp0F4W
+m5J5gFL6zPm0wcvKea7WepueNmzptOVShCgXnPAwRclpleyiIsQLJ33WHFjJJbvC
+CI3SiJTfABEDvSzdqvhM25Ea6GhMkP9xvSLPR/xZBSWXPwwXNxG6sW6PAse3UdvP
+qTtEeuDp
+=yWmf
+-----END PGP SIGNATURE-----
