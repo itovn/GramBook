@@ -1,23 +1,4 @@
 Package: vn.grambook.app
-Version: 1.0.4
-Architecture: iphoneos-arm
-Maintainer: GramBook
-Installed-Size: 7820
-Depends: firmware (>= 5.0)
-Filename: debs/vn.grambook.app_1.0.4_iphoneos-arm.deb
-Size: 3694022
-MD5sum: 93a09f592fb54d8c716ecd774632f804
-SHA1: 49bde425d21be75452435d23ef758a177d44c17d
-SHA256: b8d0284347922209ce4362070f38709740d06486cf6d5e8dca549a31486ecbc0
-Section: Ebooks
-Description: Doc sach / ebook luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, AZW3, lat trang cong, giao dien toi (khong chinh thuc)
-Author: GramBook
-Icon: file:///Applications/GramBook.app/Icon@2x.png
-Name: GramBook
-Depiction: https://itovn.github.io/GramBook/cydia/depiction.html
-Homepage: https://itovn.github.io/GramBook/
-
-Package: vn.grambook.app
 Version: 1.0.5
 Architecture: iphoneos-arm
 Maintainer: GramBook
@@ -47,6 +28,25 @@ Size: 3786352
 MD5sum: 32ade33bd81bad5407ddbd609e11143f
 SHA1: b6096c7c12cf7590974421d83e0b89d470e4f564
 SHA256: 5e96845db9828889b171d5f5220a223940b6c7226d646ed132a1ff8403cf8096
+Section: Ebooks
+Description: Doc sach / ebook luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, AZW3, lat trang cong, giao dien toi (khong chinh thuc)
+Author: GramBook
+Icon: file:///Applications/GramBook.app/Icon@2x.png
+Name: GramBook
+Depiction: https://itovn.github.io/GramBook/cydia/depiction.html
+Homepage: https://itovn.github.io/GramBook/
+
+Package: vn.grambook.app
+Version: 1.0.7
+Architecture: iphoneos-arm
+Maintainer: GramBook
+Installed-Size: 8104
+Depends: firmware (>= 5.0)
+Filename: debs/vn.grambook.app_1.0.7_iphoneos-arm.deb
+Size: 3836404
+MD5sum: f1e85f7b8f081e1fa38043d8760fa3a8
+SHA1: 55999b72b247e613d05dc6a0f64007358a26a19e
+SHA256: 939fa0b771ebd1967b6b7fed84b1dc495d94d664c95204f78d009ef7312e3a42
 Section: Ebooks
 Description: Doc sach / ebook luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, AZW3, lat trang cong, giao dien toi (khong chinh thuc)
 Author: GramBook
