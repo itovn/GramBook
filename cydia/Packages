@@ -1,23 +1,4 @@
 Package: vn.grambook.app
-Version: 1.0.7
-Architecture: iphoneos-arm
-Maintainer: GramBook
-Installed-Size: 8104
-Depends: firmware (>= 5.0)
-Filename: debs/vn.grambook.app_1.0.7_iphoneos-arm.deb
-Size: 3836404
-MD5sum: f1e85f7b8f081e1fa38043d8760fa3a8
-SHA1: 55999b72b247e613d05dc6a0f64007358a26a19e
-SHA256: 939fa0b771ebd1967b6b7fed84b1dc495d94d664c95204f78d009ef7312e3a42
-Section: Ebooks
-Description: Doc sach / ebook luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, AZW3, lat trang cong, giao dien toi (khong chinh thuc)
-Author: GramBook
-Icon: file:///Applications/GramBook.app/Icon@2x.png
-Name: GramBook
-Depiction: https://itovn.github.io/GramBook/cydia/depiction.html
-Homepage: https://itovn.github.io/GramBook/
-
-Package: vn.grambook.app
 Version: 1.0.8
 Architecture: iphoneos-arm
 Maintainer: GramBook
@@ -47,6 +28,25 @@ Size: 4734090
 MD5sum: 8f0e5cc941240773f85a09520cbb3f65
 SHA1: 2746e261086ccc4ac68c066f16986180432dcd0e
 SHA256: 8a84a2ff229adf29a1025a44fb56f4fae71e43ac1fa75de7c0c3462e884a6e5d
+Section: Ebooks
+Description: Doc sach / ebook luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, PDF, DjVu, truyen tranh CBZ / CBR, FB2, TXT, Word va nhieu dinh dang khac; lat trang cong, giao dien toi (khong chinh thuc)
+Author: GramBook
+Icon: file:///Applications/GramBook.app/Icon@2x.png
+Name: GramBook
+Depiction: https://itovn.github.io/GramBook/cydia/depiction.html
+Homepage: https://itovn.github.io/GramBook/
+
+Package: vn.grambook.app
+Version: 1.1.1
+Architecture: iphoneos-arm
+Maintainer: GramBook
+Installed-Size: 9860
+Depends: firmware (>= 5.0)
+Filename: debs/vn.grambook.app_1.1.1_iphoneos-arm.deb
+Size: 4738208
+MD5sum: f66d2e0928370889f4860adb109d2b1b
+SHA1: e1b7b7ff5eeb1dab6b49775bb1278870cbd5830f
+SHA256: cb6037376246403586656a6f23edfadfb7bf53681f8e73f2085f03f745cd44b7
 Section: Ebooks
 Description: Doc sach / ebook luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, PDF, DjVu, truyen tranh CBZ / CBR, FB2, TXT, Word va nhieu dinh dang khac; lat trang cong, giao dien toi (khong chinh thuc)
 Author: GramBook
