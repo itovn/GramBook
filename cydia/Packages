@@ -1,23 +1,4 @@
 Package: vn.grambook.app
-Version: 1.0.8
-Architecture: iphoneos-arm
-Maintainer: GramBook
-Installed-Size: 8104
-Depends: firmware (>= 5.0)
-Filename: debs/vn.grambook.app_1.0.8_iphoneos-arm.deb
-Size: 3836798
-MD5sum: aabdb973a6dae2f1faba47dcb351a474
-SHA1: 5f29b8f50ff3739281b3f64b59857be106692564
-SHA256: 85b36699fac900212ac9d2da962fe3f69286c92894fd7292cac5cea004c9ee54
-Section: Ebooks
-Description: Doc sach / ebook luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, AZW3, lat trang cong, giao dien toi (khong chinh thuc)
-Author: GramBook
-Icon: file:///Applications/GramBook.app/Icon@2x.png
-Name: GramBook
-Depiction: https://itovn.github.io/GramBook/cydia/depiction.html
-Homepage: https://itovn.github.io/GramBook/
-
-Package: vn.grambook.app
 Version: 1.1.0
 Architecture: iphoneos-arm
 Maintainer: GramBook
@@ -49,6 +30,25 @@ SHA1: e1b7b7ff5eeb1dab6b49775bb1278870cbd5830f
 SHA256: cb6037376246403586656a6f23edfadfb7bf53681f8e73f2085f03f745cd44b7
 Section: Ebooks
 Description: Doc sach / ebook luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, PDF, DjVu, truyen tranh CBZ / CBR, FB2, TXT, Word va nhieu dinh dang khac; lat trang cong, giao dien toi (khong chinh thuc)
+Author: GramBook
+Icon: file:///Applications/GramBook.app/Icon@2x.png
+Name: GramBook
+Depiction: https://itovn.github.io/GramBook/cydia/depiction.html
+Homepage: https://itovn.github.io/GramBook/
+
+Package: vn.grambook.app
+Version: 1.2.0
+Architecture: iphoneos-arm
+Maintainer: GramBook
+Installed-Size: 11704
+Depends: firmware (>= 5.0)
+Filename: debs/vn.grambook.app_1.2.0_iphoneos-arm.deb
+Size: 5493810
+MD5sum: d233415aa3fe5583327f5384cebe417d
+SHA1: c024f2aea4f99f35f78a4d7ee38089c623b19d43
+SHA256: c3aa82ab6278edf0ad97624037fda9de9874541c95440545506f9ffe298efcea
+Section: Ebooks
+Description: Doc sach / ebook va nghe sach noi luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, PDF, DjVu, truyen tranh CBZ / CBR, FB2, TXT, Word va nhieu dinh dang khac; sach noi mp3 / m4b / FLAC / Opus (toc do, hen gio, nghe nen); lat trang cong, giao dien toi (khong chinh thuc)
 Author: GramBook
 Icon: file:///Applications/GramBook.app/Icon@2x.png
 Name: GramBook
