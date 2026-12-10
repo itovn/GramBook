@@ -10,25 +10,25 @@ Architectures: iphoneos-arm
 Components: main
 Description: GramBook — đọc sách / ebook từ Telegram cho iPhone / iPad iOS 5 / iOS 6 đã jailbreak — https://itovn.github.io/GramBook/
 MD5Sum:
- f0b0f178f2f04bb60a182fb4a21461b1 2402 Packages
- 099215fd708a5352ed1160133516de15 826 Packages.gz
- 24601eada6326bc242640d0087df378c 1003 Packages.bz2
+ 6f6b7c5aef1153fe7eceee30ae820b79 2482 Packages
+ 3573a51ed3566c9464f48ca87323724b 825 Packages.gz
+ 70c841c1b340ecf2800b0cadd8e7b8f8 1027 Packages.bz2
 SHA256:
- 7ea78efdaeae175476056b758498e446261aa11e34636f0399559a7a372ffb9b 2402 Packages
- 3058fcb0df767e7e20ca9589db3b8522d2bd9882e3042ba9473fb96f3df9bcfd 826 Packages.gz
- b9357d964017432e911ff6711cbe77cefcaba377c8e405ebea3313379997b72d 1003 Packages.bz2
+ 09e13dade74744a3b0e43505c75796bc5fc01d61980b7f36cbe8a38ffaec61a9 2482 Packages
+ 15dea0badc4d1ce38a95aeda0fb1222191c0bbdfdb08137a7b2bdc8501e8f1c2 825 Packages.gz
+ 6c6f87a9a049e3fb823a0b3b3e1e65337e9cdaee867175e2531399388ef210c1 1027 Packages.bz2
 
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEQbH3fXqJHcKYXxKbP/wf15aRPS4FAmsVV34ACgkQP/wf15aR
-PS6R4gv/ba0cw43UQ7ZFRpF9otSJQY/htJgfM4cw/AC0tWVTu/xgAiAVzJmK+3yO
-wwT0erpxrnXGI/htXiyPRZo1VNVWBD4j0K0+jX0ndBGoC0wsWuLufRTfVJMP3Jtc
-kkcvzAAml5YJ3pDUi2QLp1dKHAj7/It9cjmZsq64GL0Hj3QsLuICkjCBmaI6kvxS
-tCSGU3TjMv0L5EGa2zsTkPl5XqZ+O3uUn7XmZuma8YlELpthBEJ+55tn6pX/zv52
-AnzJrqtlnP9KNzngBz6R7LOfpNvt6xB+CGH4iOc4KsmXKn5dCm5YrR6pM317tPut
-B8w+40qP/Tc91xCp1RtuYPu4TxQ911Hc5F0CSnhbFVeaeYxBieSuHceWM7tk67dn
-p8pvxuVlgXvJGjaqyVxibUpNkET902fblIfX2cdCGvKs0UDdU87datoLEC5JoBnc
-eidhgWNksi0Jch+fdOVDuha2Qk0onDUlkqmBVebSUagdpU0yybI4wvGNdoOjIrLl
-rpzGwSD+
-=c06e
+iQGzBAEBCAAdFiEEQbH3fXqJHcKYXxKbP/wf15aRPS4FAmsaL34ACgkQP/wf15aR
+PS7JWgwAgEaEstKazVPeUkxpOvfGP/ZbiEJ0ZU+hCZjwEWm/V5EyetPnN1Ps3CEx
+Qof2p6BQ2g/1Q9HMXY65xYQlBDjbjUXLMHPWGtWJxY6NclbpR0MZgjIA/bpG5L0y
+vmfjIbMqPs8Ctv9DP+VOpeW/5by8TEydXuSdIZl7/uD7nR1RO5zVyjuMGkYU5ppd
+vKEBteA49x0qbyYtzyj9pmWJwyoDnRbZ/u46R8IS2uBz/UXH+U5AUJkudYsJuPqA
+EyofWzUNp+aHKyIphBDD0JE/57hOu5Zwm0sDYTep1Gq4gmaX/z2wO700Jhnnwf4Q
+FjM+0G4fhdfTe8Xk9Af6/W3SBjccDvZvhlPb2Ad+zaTP7a4esyiBBbSIlPyW26W+
+wrfT2ducgPh3ZLitCK0L/VfRUjuTYqn6lQycDzZrdQ+7b9Rim2usMdmLMpI4rfzW
+MGrAQf5cbK8zY4O+BOdSv2DYJPH5CsaMUORrItFW7ylGTdCCD03zV4GHEj0GYk/X
+DLpbXK+h
+=eqUk
 -----END PGP SIGNATURE-----

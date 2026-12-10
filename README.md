@@ -1,6 +1,6 @@
 # Trang GramBook (nhánh gh-pages của itovn/GramBook)
 
-Trang giới thiệu và nguồn Cydia của [GramBook](https://github.com/itovn/GramBook) — đọc sách / ebook lưu trên Telegram cho iPhone /
+Trang giới thiệu và nguồn Cydia của [GramBook](https://github.com/itovn/GramBook) — đọc sách / ebook và nghe sách nói lưu trên Telegram cho iPhone /
 iPad iOS 5 / iOS 6 đã jailbreak.
 
 - Trang: https://itovn.github.io/GramBook/

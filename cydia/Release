@@ -7,10 +7,10 @@ Architectures: iphoneos-arm
 Components: main
 Description: GramBook — đọc sách / ebook từ Telegram cho iPhone / iPad iOS 5 / iOS 6 đã jailbreak — https://itovn.github.io/GramBook/
 MD5Sum:
- f0b0f178f2f04bb60a182fb4a21461b1 2402 Packages
- 099215fd708a5352ed1160133516de15 826 Packages.gz
- 24601eada6326bc242640d0087df378c 1003 Packages.bz2
+ 6f6b7c5aef1153fe7eceee30ae820b79 2482 Packages
+ 3573a51ed3566c9464f48ca87323724b 825 Packages.gz
+ 70c841c1b340ecf2800b0cadd8e7b8f8 1027 Packages.bz2
 SHA256:
- 7ea78efdaeae175476056b758498e446261aa11e34636f0399559a7a372ffb9b 2402 Packages
- 3058fcb0df767e7e20ca9589db3b8522d2bd9882e3042ba9473fb96f3df9bcfd 826 Packages.gz
- b9357d964017432e911ff6711cbe77cefcaba377c8e405ebea3313379997b72d 1003 Packages.bz2
+ 09e13dade74744a3b0e43505c75796bc5fc01d61980b7f36cbe8a38ffaec61a9 2482 Packages
+ 15dea0badc4d1ce38a95aeda0fb1222191c0bbdfdb08137a7b2bdc8501e8f1c2 825 Packages.gz
+ 6c6f87a9a049e3fb823a0b3b3e1e65337e9cdaee867175e2531399388ef210c1 1027 Packages.bz2

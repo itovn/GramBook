@@ -1,23 +1,4 @@
 Package: vn.grambook.app
-Version: 1.1.0
-Architecture: iphoneos-arm
-Maintainer: GramBook
-Installed-Size: 9856
-Depends: firmware (>= 5.0)
-Filename: debs/vn.grambook.app_1.1.0_iphoneos-arm.deb
-Size: 4734090
-MD5sum: 8f0e5cc941240773f85a09520cbb3f65
-SHA1: 2746e261086ccc4ac68c066f16986180432dcd0e
-SHA256: 8a84a2ff229adf29a1025a44fb56f4fae71e43ac1fa75de7c0c3462e884a6e5d
-Section: Ebooks
-Description: Doc sach / ebook luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, PDF, DjVu, truyen tranh CBZ / CBR, FB2, TXT, Word va nhieu dinh dang khac; lat trang cong, giao dien toi (khong chinh thuc)
-Author: GramBook
-Icon: file:///Applications/GramBook.app/Icon@2x.png
-Name: GramBook
-Depiction: https://itovn.github.io/GramBook/cydia/depiction.html
-Homepage: https://itovn.github.io/GramBook/
-
-Package: vn.grambook.app
 Version: 1.1.1
 Architecture: iphoneos-arm
 Maintainer: GramBook
@@ -47,6 +28,25 @@ Size: 5493810
 MD5sum: d233415aa3fe5583327f5384cebe417d
 SHA1: c024f2aea4f99f35f78a4d7ee38089c623b19d43
 SHA256: c3aa82ab6278edf0ad97624037fda9de9874541c95440545506f9ffe298efcea
+Section: Ebooks
+Description: Doc sach / ebook va nghe sach noi luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, PDF, DjVu, truyen tranh CBZ / CBR, FB2, TXT, Word va nhieu dinh dang khac; sach noi mp3 / m4b / FLAC / Opus (toc do, hen gio, nghe nen); lat trang cong, giao dien toi (khong chinh thuc)
+Author: GramBook
+Icon: file:///Applications/GramBook.app/Icon@2x.png
+Name: GramBook
+Depiction: https://itovn.github.io/GramBook/cydia/depiction.html
+Homepage: https://itovn.github.io/GramBook/
+
+Package: vn.grambook.app
+Version: 1.2.1
+Architecture: iphoneos-arm
+Maintainer: GramBook
+Installed-Size: 11704
+Depends: firmware (>= 5.0)
+Filename: debs/vn.grambook.app_1.2.1_iphoneos-arm.deb
+Size: 5496052
+MD5sum: b60f446a6298474d2fb3a8dd4b36c76d
+SHA1: c4213ce6a1ef853ff3e31d4428c1004f821380fd
+SHA256: ace3e24b5d7fc2ce4c3a42c43ca21533e3f16eb822052135b6b8abe3680c2b0e
 Section: Ebooks
 Description: Doc sach / ebook va nghe sach noi luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, PDF, DjVu, truyen tranh CBZ / CBR, FB2, TXT, Word va nhieu dinh dang khac; sach noi mp3 / m4b / FLAC / Opus (toc do, hen gio, nghe nen); lat trang cong, giao dien toi (khong chinh thuc)
 Author: GramBook
